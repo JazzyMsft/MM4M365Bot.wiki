@@ -1,4 +1,7 @@
 # Act 1, Scene 1 - the Sales meeting
+
+***
+
 ### It's the First Monday of the Month sales team meeting. Lesley, the sales manager, shows the sales figures for the last month, indicating a significant dip in revenue.
 
 _Lesley_: "I'm concerned about our performance last month. Until last week I thought we were on track to close several deals. What happened?"
