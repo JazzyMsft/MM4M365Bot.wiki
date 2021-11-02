@@ -21,7 +21,7 @@ _Bob_: "I put the contract in the client file; didn't you see it"
 
 _Jenny_: "No, but even if I had we don’t have a PO"
 
-_Rangana _(operations representative): "Errr…it's the first we have heard about this; it’s not scheduled. When have the promised Novis we would start?"
+_Rangana_ (operations representative): "Errr…it's the first we have heard about this; it’s not scheduled. When have the promised Novis we would start?"
 
 _Bob_: "We mentioned next week; that's what got it over the line."
 
