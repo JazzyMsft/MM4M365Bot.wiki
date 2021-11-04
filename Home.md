@@ -4,6 +4,8 @@ Purpose: This pages gives a brief overview of the MM4M365Bot Project utilizing t
 
 ### Project Manager: Jasmine Hoegh
 
+[Project Plan](Initial MM4M365 Project Plan.pdf)
+
 Initial Assessment of Change Management Program Health [Proxima Assessment](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2FJazzyMsft%2FMM4M365Bot%2Fgh-pages%2FGroup2%2520-%2520%2520Prosci-Proxima-Offline-v1.0.2.xlsx&wdOrigin=BROWSELINK)
 ## Name of the project and organization: MSFT Maturity Model Info Bot Deck for Microsoft Maturity Model 
 
